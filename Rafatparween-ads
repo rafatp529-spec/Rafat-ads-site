@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rafat Ads Site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px;
+        background-color: #f7f7f7;
+      }
+      h1 {
+        color: #333;
+      }
+      p {
+        font-size: 18px;
+        color: #555;
+      }
+      a {
+        color: #007bff;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome to Rafat Ads Service</h1>
+    <p>Freelancer | Digital Ads | Marketing</p>
+    <p>Helping your business grow with powerful online advertising.</p>
+    <p>📧 Contact me at: yourname@email.com</p>
+  </body>
+</html>
